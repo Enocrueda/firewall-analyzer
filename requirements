@@ -1,0 +1,10 @@
+# Firewall Log Analyzer - Dependencies
+# Python 3.8+ required
+
+# No external dependencies needed
+# This tool uses only Python Standard Library
+
+# For future versions:
+# pandas==2.0.0      # For data analysis
+# requests==2.31.0   # For API calls
+# rich==13.0.0       # For beautiful terminal output
